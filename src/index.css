@@ -1,17 +1,17 @@
-/* Fondo general */
+/* General Background */
 .outer-container {
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  background: #DED3C4; /* Fondo exterior */
+  background: #DED3C4;
   padding: 20px;
   box-sizing: border-box;
 }
 
-/* Contenedor central */
+/* Main App Container */
 .container {
-  background: #555879; /* Fondo interior */
+  background: #555879;
   padding: 32px;
   border-radius: 12px;
   box-shadow: -20px -20px 0px 0px rgba(100, 100, 100, 0.1);
@@ -24,19 +24,19 @@
   box-sizing: border-box;
 }
 
-/* Título */
+/* Title */
 h1 {
   margin-bottom: 16px;
   color: #fff;
   font-family: Arial, sans-serif;
 }
 
-/* SearchBar moderno */
+/* SearchBar */
 .search-container {
   display: flex;
   gap: 12px;
   margin-bottom: 16px;
-  background: #ffffff33; /* Fondo semitransparente */
+  background: #ffffff33;
   padding: 8px;
   border-radius: 8px;
   box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
@@ -73,9 +73,9 @@ h1 {
   transform: translateY(1px);
 }
 
-/* Lista de repositorios moderna */
+/** Repo List */
 .repo-list {
-  background: #98A1BC; /* Fondo semitransparente */
+  background: #98A1BC;
   border-radius: 8px;
   overflow: hidden;
 }
@@ -96,6 +96,7 @@ h1 {
   background: rgba(255, 255, 255, 0.1);
 }
 
+/* Filters */
 .filters {
   display: flex;
   gap: 12px;
