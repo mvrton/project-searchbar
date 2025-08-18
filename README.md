@@ -26,7 +26,7 @@ cd reposearch-react
 Install dependencies:
 
 npm install
-
+```
 ---
 
 **## Running the Project**
@@ -34,17 +34,17 @@ npm install
 Start the development server:
 ```bash
 npm run dev
-
+```
 
 **Build the production version:**
 ```bash
 npm run build
 npm run preview
-
+```
 **Running Tests**
 ```bash
 npm run test
-
+```
 
 Tests include:
 
