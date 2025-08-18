@@ -26,6 +26,8 @@ git clone https://github.com/mvrton/project-searchbar.git
 cd project-searchbar
 npm install
 
+---
+
 *## Running the Project*
 
 Start the development server:
