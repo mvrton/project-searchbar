@@ -48,11 +48,11 @@ npm run test
 
 Tests include:
 
-Rendering the SearchBar component.
-Clicking the search button.
-Pressing Enter to search.
+-Rendering the SearchBar component.
+-Clicking the search button.
+-Pressing Enter to search.
 
 **## Future Improvements**
 
-Add pagination for repositories.
-Sort repositories by stars or last updated.
+-Add pagination for repositories.
+-Sort repositories by stars or last updated.
