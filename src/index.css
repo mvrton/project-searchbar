@@ -1,68 +1,152 @@
-:root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
-}
-
-body {
-  margin: 0;
+/* Fondo general */
+.outer-container {
   display: flex;
-  place-items: center;
-  min-width: 320px;
+  justify-content: center;
+  align-items: center;
   min-height: 100vh;
+  background: #DED3C4; /* Fondo exterior */
+  padding: 20px;
+  box-sizing: border-box;
 }
 
+/* Contenedor central */
+.container {
+  background: #555879; /* Fondo interior */
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: -20px -20px 0px 0px rgba(100, 100, 100, 0.1);
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  box-sizing: border-box;
+}
+
+/* Título */
 h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
+  margin-bottom: 16px;
+  color: #fff;
+  font-family: Arial, sans-serif;
 }
 
-button {
+/* SearchBar moderno */
+.search-container {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  background: #ffffff33; /* Fondo semitransparente */
+  padding: 8px;
   border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
-  }
+.search-input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+  background: #fff;
+  transition: box-shadow 0.2s;
+}
+
+.search-button {
+  padding: 10px 16px;
+  background-color: #EAA64D;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.search-button:hover {
+  background-color: #C97A20;
+  transform: translateY(-1px);
+}
+
+.search-button:active {
+  transform: translateY(1px);
+}
+
+/* Lista de repositorios moderna */
+.repo-list {
+  background: #98A1BC; /* Fondo semitransparente */
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.repo-item {
+  padding: 12px 16px;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+.repo-item:last-child {
+  border-bottom: none;
+}
+
+.repo-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  background: #ffffff33;
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.filter-input, .filter-select {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+  background: #fff;
+  flex: 1;
+}
+
+.filter-select {
+  flex: 0.5;
+  cursor: pointer;
+}
+
+/* Status messages */
+.status-message {
+  padding: 16px;
+  border-radius: 8px;
+  margin: 12px 0;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Loading */
+.status-message.loading {
+  background: rgba(234, 166, 77, 0.2);
+  color: #EAA64D;
+}
+
+/* Error */
+.status-message.error {
+  background: rgba(220, 53, 69, 0.2);
+  color: #dc3545;
+}
+
+/* Empty (no repos found) */
+.status-message.empty {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  font-style: italic;
 }
