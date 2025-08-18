@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": "dist",
+    "declaration": false,
+    "allowImportingTsExtensions": false
+  },
+  "exclude": [
+    "node_modules",
+    "src/stories",
+    "tests",
+    "vitest.config.ts"
+  ]
+}
