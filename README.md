@@ -8,11 +8,11 @@
 ## Features
 
 - Search GitHub users
-- Display repositories with **name**, **language**, and **link**
-- Filter repositories by **name** and **language**
-- Styled with CSS for a clean, responsive UI
-- Storybook for component visualization
-- Tested with Vitest and React Testing Library
+- Display repositories with **name**, **language**, and **link**.
+- Filter repositories by **name** and **language**.
+- Styled with CSS for a clean, responsive UI.
+- Storybook for component visualization.
+- Tested with Vitest and React Testing Library.
 
 ---
 
@@ -48,11 +48,11 @@ npm run test
 
 Tests include:
 
-Rendering the SearchBar component
-Clicking the search button
-Pressing Enter to search
+Rendering the SearchBar component.
+Clicking the search button.
+Pressing Enter to search.
 
 **## Future Improvements**
 
-Add pagination for repositories
-Sort repositories by stars or last updated
+Add pagination for repositories.
+Sort repositories by stars or last updated.
