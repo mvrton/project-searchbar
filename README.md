@@ -27,19 +27,22 @@ Install dependencies:
 
 npm install
 
-Running the Project
+---
+
+**## Running the Project**
 
 Start the development server:
-
+```bash
 npm run dev
 
 
-Build the production version:
-
+**Build the production version:**
+```bash
 npm run build
 npm run preview
 
-Running Tests
+**Running Tests**
+```bash
 npm run test
 
 
@@ -49,8 +52,7 @@ Rendering the SearchBar component
 Clicking the search button
 Pressing Enter to search
 
-Future Improvements
+**## Future Improvements**
 
 Add pagination for repositories
-
 Sort repositories by stars or last updated
